@@ -24,8 +24,9 @@ If elan is not installed:
 
 ```bash
 curl --fail --silent --show-error --location --retry 3 \
-  https://raw.githubusercontent.com/leanprover/elan/e9268f8b213e09a99768befe548049c046074225/elan-init.sh \
+  https://raw.githubusercontent.com/leanprover/elan/a39a93da45933cf1244b1cda1a300b5804366a15/elan-init.sh \
   -o /tmp/math19-elan-init.sh
+printf '%s  %s\n' 4e745b036b1b79a11c88efd607032cf10bf81ed51eada7a8428078975cb26727 /tmp/math19-elan-init.sh | sha256sum --check
 sh /tmp/math19-elan-init.sh -y --no-modify-path --default-toolchain none
 ```
 
